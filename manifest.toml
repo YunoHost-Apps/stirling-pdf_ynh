@@ -7,7 +7,7 @@ name = "Stirling PDF"
 description.en = "Perform various operations on PDF files"
 description.fr = "Effectuez diverses opérations sur des fichiers PDF"
 
-version = "3.5.0~ynh2"
+version = "3.6.1~ynh1"
 
 maintainers = []
 
@@ -54,8 +54,8 @@ ram.runtime = "400M"
     [resources.sources.main]
     in_subdir = false
     rename= "Stirling-PDF.jar"
-    url = "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF.jar"
-    sha256 = "53e2cd9fd3b8b8beaaab7e6c2c929c80f6f355326418e6703790ed412e2afca9"
+    url = "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.1/Stirling-PDF.jar"
+    sha256 = "6183dd32d427af06accf061f2bb838feb8813c4a444292acb336c583ac1743ad"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset = "Stirling-PDF.jar"
